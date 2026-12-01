@@ -75,6 +75,37 @@ button, input, select { font: inherit; }
 }
 .fullscreen-toggle.is-active svg { transform: rotate(180deg); }
 
+.portal-home-link {
+  position: fixed;
+  top: clamp(12px, 1.6vh, 22px);
+  left: clamp(14px, 1.5vw, 26px);
+  z-index: 100;
+  height: clamp(44px, 3.4vw, 56px);
+  padding: 0 clamp(14px, 1.3vw, 20px);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 3px solid #a6d9ae;
+  border-radius: 18px;
+  background: rgba(255, 254, 248, 0.96);
+  color: var(--leaf-dark);
+  font-size: clamp(.92rem, 1.05vw, 1.12rem);
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #95cc9f, 0 8px 18px rgba(36, 84, 52, 0.2);
+  transition: transform .14s cubic-bezier(.34,1.56,.64,1), background .14s;
+}
+.portal-home-link:hover, .portal-home-link:focus-visible {
+  transform: translateY(-2px);
+  background: #effbf0;
+  outline: 3px solid #59be7b;
+  outline-offset: 2px;
+}
+.portal-home-link:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #95cc9f;
+}
+
 /* Tactile Storybook Buttons */
 .btn-launch, .btn-wood, .btn-mint {
   display: inline-flex;
